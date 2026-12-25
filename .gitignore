@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
-checkpoints/*.pt
 .ipynb_checkpoints/
+checkpoints/*.pt
+!checkpoints/.gitkeep
+!checkpoints/*.json

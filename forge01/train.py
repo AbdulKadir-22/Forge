@@ -3,14 +3,17 @@
 from __future__ import annotations
 
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import torch
 import torch.nn as nn
 
-from model import BigramLM
+from forge01.model import BigramLM
 from tokenizer import CharTokenizer
 
-DATA_PATH = Path("datasets/tinyshakespear.txt")
+DATA_PATH = Path("datasets/tinyshakespeare.txt")
 CHECKPOINT_DIR = Path("checkpoints")
 MODEL_PATH = CHECKPOINT_DIR / "bigram.pt"
 TOKENIZER_PATH = CHECKPOINT_DIR / "tokenizer.json"
