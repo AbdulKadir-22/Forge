@@ -1,0 +1,76 @@
+{
+  "device": "cuda",
+  "temperature": 0.8,
+  "top_k": 10,
+  "gen_tokens": 200,
+  "seed": 1337,
+  "prompts": [
+    "ROMEO:",
+    "First Citizen:\n"
+  ],
+  "models": [
+    {
+      "name": "Forge 0.1",
+      "architecture": "Bigram",
+      "params": 4225,
+      "ckpt_bytes": 18594,
+      "context_length": 1,
+      "train_loss_ckpt": null,
+      "val_loss_ckpt": null,
+      "ckpt_step": null,
+      "val_loss": 2.483328342437744,
+      "val_perplexity": 11.98107525026128,
+      "val_bpc": 3.5826854845339433,
+      "val_tokens_eval": 111539,
+      "fwd_tokens_per_sec": 355541997.52920324,
+      "gen_tokens_per_sec": 4907.835933067133,
+      "gen_ms_per_token": 0.2037557924995781,
+      "samples": {
+        "ROMEO:": "ROMEO:\n\nCEThe the we wind t s s, be mad ser bu and whanthand my thaitangs ar hthar ay he he thar melasomof ar thar an,\nTER:\nAn oroure owhthetof is h be t il murthe,\n\nWindee senghin fat st ilior ts, and t h ",
+        "First Citizen:\n": "First Citizen:\n\n\nCEThe the we wind t s s, be mad ser bu and whanthand my thaitangs ar hthar ay he he thar melasomof ar thar an,\nTER:\nAn oroure owhthetof is h be t il murthe,\n\nWindee senghin fat st ilior ts, and t h "
+      }
+    },
+    {
+      "name": "Forge 0.2",
+      "architecture": "MLP (ReLU)",
+      "params": 25937,
+      "ckpt_bytes": 106393,
+      "context_length": 8,
+      "train_loss_ckpt": 1.882048,
+      "val_loss_ckpt": 2.058135,
+      "ckpt_step": 5000,
+      "val_loss": 2.0591218924627572,
+      "val_perplexity": 7.839083229112965,
+      "val_bpc": 2.9706849428419173,
+      "val_tokens_eval": 111532,
+      "fwd_tokens_per_sec": 10021847.650418818,
+      "gen_tokens_per_sec": 4034.4712078278826,
+      "gen_ms_per_token": 0.24786395750197698,
+      "samples": {
+        "ROMEO:": "ROMEO:\nAre beare,\nO, will to lower that and bute to tave and my the hather farthy un the herel weether ane ar your he fall to horm he buttert ford he ceve the will,\nWhel weesent, will ther are by beather fo",
+        "First Citizen:\n": "First Citizen:\nWhen thy brigher and of his the sient bute to tave and my the hather farthy un the herel weether ane ar your he fall to horm he buttert ford he ceve the will,\nWhel weesent, will ther are by beather fo"
+      }
+    },
+    {
+      "name": "Forge 0.3",
+      "architecture": "GPT (4L/4H/d128)",
+      "params": 818048,
+      "ckpt_bytes": 3555441,
+      "context_length": 128,
+      "train_loss_ckpt": 1.6061877638101578,
+      "val_loss_ckpt": 1.7710744798183442,
+      "ckpt_step": 3000,
+      "val_loss": 1.7709881577781914,
+      "val_perplexity": 5.8766575580550215,
+      "val_bpc": 2.554995832699678,
+      "val_tokens_eval": 111488,
+      "fwd_tokens_per_sec": 492141.2170564589,
+      "gen_tokens_per_sec": 538.0751637602909,
+      "gen_ms_per_token": 1.8584764124989306,
+      "samples": {
+        "ROMEO:": "ROMEO:\nAll before will and is the the dide, but of than\nhat the day hands art thee should to best that and\nAre the confortation to heavent, to that you have;\nAnd that misters of in the staid of the death. T",
+        "First Citizen:\n": "First Citizen:\nWhen thy bridler and is by be madish\nThou be what hath my day hands art thee should to be\nwethat a his word of hand a will must of the course\nBing my folier, and is the what that staid of the death\nI "
+      }
+    }
+  ]
+}
